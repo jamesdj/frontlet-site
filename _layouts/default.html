@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title != site.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.6 Georgia, "Times New Roman", serif; max-width: 42rem;
+         margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1, h2, h3, nav { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.25; }
+  h1 { font-size: 1.8rem; } h2 { font-size: 1.3rem; margin-top: 2.2rem; } h3 { font-size: 1.08rem; }
+  nav { font-size: .95rem; margin-bottom: 2rem; }
+  nav a { margin-right: 1.1rem; }
+  a { color: #2f6db3; }
+  @media (prefers-color-scheme: dark) { a { color: #8ab4f0; } }
+  footer { margin-top: 3rem; font-size: .9rem; opacity: .75; }
+</style>
+</head>
+<body>
+<nav><a href="/">Frontlet</a><a href="/privacy/">Privacy</a><a href="/delete-account/">Delete account</a></nav>
+<main>
+{{ content }}
+</main>
+<footer>Questions: <a href="mailto:support@frontlet.org">support@frontlet.org</a></footer>
+</body>
+</html>
