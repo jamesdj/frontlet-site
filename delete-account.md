@@ -35,7 +35,7 @@ untrained, but deleted recordings are never used for training again.
 **Want to keep your account?** **Settings → Data and privacy → "Delete my
 contributed data"** removes only your review history, word-level events,
 recordings and feedback reports, and keeps your account, queues and
-schedule.
+schedule. See [Deleting your data](/delete-data/).
 
 ## Without the app
 
